@@ -1,0 +1,60 @@
+import { CourtCharge } from '../types/investigation';
+
+export const COURT_CHARGES: CourtCharge[] = [
+  {
+    id: 'food-stealing',
+    countNumber: 'COUNT I',
+    title: 'First-Degree Food Stealing',
+    evidence: 'Claimed "I’m not hungry, I don’t want anything," then surgically relocated 40% of a friend’s fries.',
+    severity: 'Extra Spicy Felony',
+    metric: 'foodObsession',
+  },
+  {
+    id: 'excessive-sleeping',
+    countNumber: 'COUNT II',
+    title: 'Excessive Sleeping & Alarm Neglect',
+    evidence: 'Left six consecutive morning alarms ringing in emotional distress while negotiating for "five more minutes."',
+    severity: 'Horizontal Misdemeanour',
+    metric: 'laziness',
+  },
+  {
+    id: 'procrastination',
+    countNumber: 'COUNT III',
+    title: 'Professional Procrastination',
+    evidence: 'Postponed a five-minute task for three business weeks using elite avoidance choreography.',
+    severity: 'Chronically Deferred',
+    metric: 'laziness',
+  },
+  {
+    id: 'overthinking',
+    countNumber: 'COUNT IV',
+    title: 'Disturbing Levels of Overthinking',
+    evidence: 'Spent 47 minutes drafting a four-word text message and replayed a joke from 2019 at 2:14 AM.',
+    severity: 'Brain Buffering Violation',
+    metric: 'overthinking',
+  },
+  {
+    id: 'phone-usage',
+    countNumber: 'COUNT V',
+    title: 'Unnecessary Phone Usage',
+    evidence: 'Closed an app, locked the screen, and immediately reopened the exact same app 0.8 seconds later.',
+    severity: 'Thumb Overwork',
+    metric: 'techAddiction',
+  },
+  {
+    id: 'bad-excuses',
+    countNumber: 'COUNT VI',
+    title: 'Criminal Levels of Bad Excuses',
+    evidence: 'Typed "On my way!" while still deciding which socks match today’s vibe.',
+    severity: 'Creative Fiction',
+    metric: 'excuses',
+  },
+  {
+    id: 'common-sense',
+    countNumber: 'COUNT VII',
+    title: 'Suspicious Common Sense Activity',
+    evidence: 'Walked into a room with pure confidence, immediately forgot the mission, and looked in the fridge anyway.',
+    severity: 'Error 404 Infraction',
+    metric: 'commonSense',
+  },
+];

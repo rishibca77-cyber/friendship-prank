@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nb-cream: #FFF8E9;
+    --nb-paper: #FFFDF7;
+    --nb-warm: #F5E8CE;
+    --nb-yellow: #FFD166;
+    --nb-orange: #FF7043;
+    --nb-pink: #FF9EB5;
+    --nb-brown: #342A25;
+    --nb-mint: #C7F9CC;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--nb-cream);
+    color: var(--nb-brown);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-case {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Tactile indie cartoon dossier card & button surfaces */
+.nb-card {
+  background-color: #FFFDF7;
+  border: 2px solid #342A25;
+  box-shadow: 4px 4px 0px #342A25;
+}
+
+.nb-card-soft {
+  background-color: #FFFDF7;
+  border: 1.5px solid rgba(52, 42, 37, 0.22);
+  box-shadow: 0 2px 0 rgba(52, 42, 37, 0.08);
+}
+
+.nb-btn-primary {
+  background-color: #FF7043;
+  color: #FFFDF7;
+  border: 2px solid #342A25;
+  box-shadow: 3px 3px 0px #342A25;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+.nb-btn-primary:hover:not(:disabled) {
+  background-color: #F45D2F;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #342A25;
+}
+
+.nb-btn-primary:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #342A25;
+}
+
+.nb-btn-yellow {
+  background-color: #FFD166;
+  color: #342A25;
+  border: 2px solid #342A25;
+  box-shadow: 3px 3px 0px #342A25;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+.nb-btn-yellow:hover:not(:disabled) {
+  background-color: #F8C44C;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #342A25;
+}
+
+.nb-btn-yellow:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #342A25;
+}
+
+.nb-btn-secondary {
+  background-color: #FFFDF7;
+  color: #342A25;
+  border: 2px solid #342A25;
+  box-shadow: 3px 3px 0px #342A25;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+.nb-btn-secondary:hover:not(:disabled) {
+  background-color: #F7ECD5;
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0px #342A25;
+}
+
+.nb-btn-secondary:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0px #342A25;
+}
+
+/* Official rubber stamp styling */
+.nb-stamp {
+  border: 3px solid currentColor;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-family: 'JetBrains Mono', monospace;
+  font-weight: 700;
+  transform: rotate(-6deg);
+}
+
+/* Subtle paper grid pattern for dossier sheets */
+.nb-dossier-grid {
+  background-image:
+    linear-gradient(to right, rgba(52, 42, 37, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 42, 37, 0.045) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes stampPop {
+  0% { transform: scale(1.6) rotate(-14deg); opacity: 0; }
+  65% { transform: scale(0.95) rotate(-5deg); opacity: 1; }
+  100% { transform: scale(1) rotate(-6deg); opacity: 1; }
+}
+
+@keyframes scannerSweep {
+  0%, 100% { transform: translateY(-100%); }
+  50% { transform: translateY(100%); }
+}
+
+@keyframes wiggleNoodle {
+  0%, 100% { transform: rotate(0deg); }
+  25% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.4s ease-in-out infinite;
+}
+
+.animate-stamp-pop {
+  animation: stampPop 380ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-scanner-sweep {
+  animation: scannerSweep 2.4s ease-in-out infinite;
+}
+
+.animate-wiggle {
+  animation: wiggleNoodle 450ms ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-slow,
+  .animate-stamp-pop,
+  .animate-scanner-sweep,
+  .animate-wiggle {
+    animation: none;
+  }
+}
